@@ -3,7 +3,7 @@
 - 🌱 I’m currently learning Claude.
 - 👯 I collaborate with companies to make them grow and succeed.
 💬 Ask me about Accounting, Finance, Business Intelligence and automation.
-- 📫 How to reach me: mobile 341 2561221
+- 📫 How to reach me: mobile +54 9 341 2561221     apgalimberti@hotmail.com 
 - 😄 Pronouns: she/her
 Link to my most recent Business Intelligence project:
 - https://docs.google.com/document/d/1a7FU7FA6JGUcfsxG7fTk_CEAM5oKTIPzDSEAX1VRxHQ/edit?usp=sharing
