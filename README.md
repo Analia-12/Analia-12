@@ -5,7 +5,7 @@
 💬 Ask me about Accounting, Finance, Business Intelligence and automation.
 - 📫 How to reach me: mobile 341 2561221
 - 😄 Pronouns: she/her
-- Link to my most recent project in Business Intelligence
+Link to my most recent Business Intelligence project:
 - https://docs.google.com/document/d/1a7FU7FA6JGUcfsxG7fTk_CEAM5oKTIPzDSEAX1VRxHQ/edit?usp=sharing
 - GOOGLE SHEETS: HojaTP1_BI
 https://docs.google.com/spreadsheets/d/1BuF2IWPkbO6O7HJXed1ZoBBPkHJyww-IjHUIoATxWcA/edit?gid=234132195#gid=234132195
